@@ -30,9 +30,10 @@ Before that I worked as a **QA / test engineer at Gaming Laboratories Internatio
 |---|---|---|
 | [**HALO**](https://github.com/sherzock/Halo-Shell-Public) | A full desktop shell for Arch Linux: bar, launcher, notification server, lock screen, music with synced lyrics and a PipeWire EQ, privacy tools, and boot theming generated from a single palette. Used daily. | QML · Quickshell · Hyprland · Python · Shell |
 | [**Advanced Graphics Engine**](https://github.com/sherzock/Advanced-Graphics-Progamming-Engine) | Forward / deferred renderer with G-buffer views, bloom and relief mapping, and an editor (hierarchy, inspector, transforms). Built in a team of two. | C++ · OpenGL · GLSL |
-| [**Vulkan RAII renderer**](https://github.com/sherzock/RAII_P5_Vulkan) | Vulkan renderer written around RAII resource ownership. | C++ · Vulkan |
-| [**CUDA FilterBox**](https://github.com/sherzock/Cuda_FilterBox) | GPU image filters implemented as CUDA kernels. | C++ · CUDA |
-| [**Eulerian fluid**](https://github.com/sherzock/ASA_1_Practica_3) | Grid-based (Eulerian) fluid simulation. | C++ |
+| [**Vulkan deferred renderer**](https://github.com/sherzock/RAII_P5_Vulkan) | PBR deferred renderer with **hardware ray-traced soft shadows** (ray query + denoise), cascaded shadow maps, SSAO and HDR bloom / ACES tone mapping. | C++ · Vulkan · GLSL |
+| [**CUDA FilterBox**](https://github.com/sherzock/Cuda_FilterBox) | GPU convolution optimized with constant and shared memory, plus a full **Canny edge detector** running on the GPU. | C++ · CUDA |
+| [**Eulerian fluid**](https://github.com/sherzock/ASA_1_Practica_3) | 2D incompressible fluid on a MAC grid: semi-Lagrangian advection, viscosity and pressure projection solved with PCG. | C++ · OpenGL |
+| [**Rigid-body constraints**](https://github.com/sherzock/Animacion_y_Simulacion_1_Practica_2) | Physics engine written from scratch: rigid bodies with joint constraints, using symplectic, implicit and Lagrange-multiplier integration. | C# · Unity |
 
 <sub>Older work: a team-built OpenGL game engine, a C++ client-server chat, Unity/Unreal games, physics sims and VR/AR projects.</sub>
 
